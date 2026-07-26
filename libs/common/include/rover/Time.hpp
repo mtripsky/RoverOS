@@ -2,17 +2,15 @@
 
 #include <chrono>
 
-namespace rover
-{
+namespace rover {
 
 using Clock = std::chrono::steady_clock;
 using TimePoint = Clock::time_point;
 using Duration = Clock::duration;
 
 [[nodiscard]]
-inline TimePoint Now()
-{
+inline TimePoint Now() {
     return Clock::now();
 }
 
-}  // namespace rover
+} // namespace rover

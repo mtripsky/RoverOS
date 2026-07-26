@@ -7,6 +7,10 @@ project(
     LANGUAGES CXX
 )
 
+set(CMAKE_CXX_CLANG_TIDY
+    clang-tidy
+)
+
 enable_testing()
 
 list(APPEND CMAKE_MODULE_PATH

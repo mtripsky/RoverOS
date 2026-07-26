@@ -2,27 +2,22 @@
 
 #include <cstdint>
 
-namespace rover
-{
+namespace rover {
 
-struct RobotId
-{
+struct RobotId{
     std::uint32_t value;
 };
 
-struct SensorId
-{
+struct SensorId {
     std::uint32_t value;
 };
 
-struct FrameNumber
-{
+struct FrameNumber {
     std::uint64_t value;
 };
 
-struct Timestamp
-{
+struct Timestamp {
     std::uint64_t value;
 };
 
-}
+} // namespace rover

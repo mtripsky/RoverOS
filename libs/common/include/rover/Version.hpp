@@ -2,11 +2,9 @@
 
 #include <string>
 
-namespace rover
-{
+namespace rover {
 
-struct Version
-{
+struct Version {
     int major{};
     int minor{};
     int patch{};

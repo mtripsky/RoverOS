@@ -2,10 +2,9 @@
 
 #include <numbers>
 
-namespace rover
-{
+namespace rover {
 
-inline constexpr double Pi = std::numbers::pi;
+  inline constexpr double Pi = std::numbers::pi;
 
 inline constexpr double TwoPi = 2.0 * Pi;
 

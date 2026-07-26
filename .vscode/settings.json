@@ -1,0 +1,7 @@
+{
+  "editor.formatOnSave": true,
+  "clangd.arguments": [
+    "--background-index"
+  ],
+  "clang-format.executable": "/Users/mtripsky/Projects/RoverOS/.clang-format",
+}
