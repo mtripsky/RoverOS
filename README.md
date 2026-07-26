@@ -23,6 +23,12 @@ The final system will support:
 
 ---
 
+## Build the project
+``` 
+   cmake --preset default
+   cmake --build build
+   ctest --test-dir build
+```
 ## Project Goals
 
 ### Primary Goals

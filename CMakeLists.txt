@@ -7,11 +7,13 @@ project(
     LANGUAGES CXX
 )
 
+enable_testing()
+
 list(APPEND CMAKE_MODULE_PATH
     "${CMAKE_SOURCE_DIR}/cmake")
 
 include(StandardProjectSettings)
+include(CompilerWarnings)
 
 add_subdirectory(libs)
-add_subdirectory(apps)
 add_subdirectory(tests)
